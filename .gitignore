@@ -1,0 +1,15 @@
+target/
+build/
+out/
+*.class
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+# keep VS Code shared config, ignore the rest
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json

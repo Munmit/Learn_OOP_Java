@@ -1,0 +1,13 @@
+legacy_id,name,email,date_of_birth,type,registration_no
+1001,Ada Lovelace,ada@example.com,1990-03-14,INDIVIDUAL,
+1002,  Grace Hopper ,GRACE@EXAMPLE.COM,1985-12-09,INDIVIDUAL,
+1003,Alan Turing,alan@example,1992-06-23,INDIVIDUAL,
+1004,,nobody@example.com,1988-01-01,INDIVIDUAL,
+1005,Linus T,linus@example.com,2099-01-01,INDIVIDUAL,
+1006,Margaret Hamilton,margaret@example.com,14/08/1980,INDIVIDUAL,
+1007,Ada Lovelace,ada@example.com,1990-03-14,INDIVIDUAL,
+1008,Acme Pte Ltd,finance@acme.example,,CORPORATE,201912345K
+1009,Globex Corp,info@globex.example,,CORPORATE,
+1010,Tim B,tim@example.com,,INDIVIDUAL,
+1011,Katherine J,kat@example.com,1918-08-26,INDIVIDUAL,
+1012,Dennis R,dennis@example.com,1941-09-09,PERSON,
